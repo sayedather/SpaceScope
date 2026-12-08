@@ -1,0 +1,26 @@
+# Swift / Xcode generated files
+.build/
+.swiftpm/
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+# Compiled distribution artifacts
+dist/
+*.app/
+*.dmg
+*.dSYM/
+*.pkg
+# macOS and local logs
+.DS_Store
+*.log
+# Local configuration and private signing material
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile

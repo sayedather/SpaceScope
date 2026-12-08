@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleExecutable</key><string>SpaceScope</string>
+<key>CFBundleIdentifier</key><string>com.spacescope.local</string>
+<key>CFBundleName</key><string>SpaceScope</string>
+<key>CFBundleDisplayName</key><string>SpaceScope</string>
+<key>CFBundleIconFile</key><string>AppIcon.icns</string>
+<key>NSHumanReadableCopyright</key><string>© 2026–2027 Syed Ather. A SmartHub Project.</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>2.1.0</string>
+<key>CFBundleVersion</key><string>24</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSDocumentsFolderUsageDescription</key><string>SpaceScope scans file metadata to show how much storage your documents use.</string>
+<key>NSDesktopFolderUsageDescription</key><string>SpaceScope scans file metadata to show how much storage your desktop uses.</string>
+<key>NSDownloadsFolderUsageDescription</key><string>SpaceScope scans file metadata to show how much storage your downloads use.</string>
+<key>NSRemovableVolumesUsageDescription</key><string>SpaceScope scans file metadata on a volume you choose.</string>
+<key>NSNetworkVolumesUsageDescription</key><string>SpaceScope scans file metadata on a volume you choose.</string>
+</dict></plist>

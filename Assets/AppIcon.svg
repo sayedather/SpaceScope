@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#263f67"/><stop offset=".52" stop-color="#152943"/><stop offset="1" stop-color="#0b1729"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#70c9ff"/><stop offset="1" stop-color="#3173e3"/></linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#65e0cf"/><stop offset="1" stop-color="#159b9c"/></linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b3a4fc"/><stop offset="1" stop-color="#7364d7"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffda96"/><stop offset="1" stop-color="#e49e4d"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#a8cde8"/></linearGradient>
+  </defs>
+  <!-- macOS icon artwork with transparent outer padding -->
+  <rect x="104" y="116" width="816" height="816" rx="188" fill="#071324" opacity=".12"/>
+  <rect x="105" y="106" width="814" height="824" rx="186" fill="#081526" opacity=".18"/>
+  <rect x="104" y="96" width="816" height="816" rx="184" fill="url(#bg)" stroke="#526988" stroke-width="3"/>
+  <rect x="118" y="110" width="788" height="788" rx="172" fill="none" stroke="#a4c3e3" stroke-opacity=".13" stroke-width="2"/>
+  <!-- Treemap: proportional rounded blocks, inset into a disk analyzer panel -->
+  <rect x="202" y="210" width="620" height="596" rx="50" fill="#0a1526" stroke="#6e8aa8" stroke-opacity=".38" stroke-width="3"/>
+  <rect x="224" y="232" width="328" height="352" rx="24" fill="url(#blue)"/>
+  <rect x="568" y="232" width="232" height="178" rx="24" fill="url(#teal)"/>
+  <rect x="568" y="426" width="232" height="158" rx="24" fill="url(#violet)"/>
+  <rect x="224" y="600" width="186" height="184" rx="24" fill="url(#violet)"/>
+  <rect x="426" y="600" width="126" height="184" rx="24" fill="url(#teal)"/>
+  <rect x="568" y="600" width="232" height="184" rx="24" fill="url(#gold)"/>
+  <!-- Scope / magnifier. High contrast at small icon sizes. -->
+  <path d="M607 587 L765 745" stroke="#071324" stroke-width="100" stroke-linecap="round" opacity=".52"/>
+  <path d="M607 587 L765 745" stroke="url(#rim)" stroke-width="65" stroke-linecap="round"/>
+  <circle cx="483" cy="463" r="193" fill="#0b2036" fill-opacity=".22" stroke="#081528" stroke-width="60" stroke-opacity=".38"/>
+  <circle cx="483" cy="463" r="193" fill="#a7e2ff" fill-opacity=".13" stroke="url(#rim)" stroke-width="38"/>
+  <path d="M360 425 A130 130 0 0 1 446 339" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="13" stroke-linecap="round"/>
+</svg>

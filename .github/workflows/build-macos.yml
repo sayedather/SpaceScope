@@ -1,0 +1,20 @@
+name: Build macOS package
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  macos:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift test
+      - run: ./build-dmg.sh --universal
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SpaceScope-unsigned-distribution
+          path: |
+            dist/*.dmg
+            dist/*.sha256
